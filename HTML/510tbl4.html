@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Third Table</title>
+</head>
+<style>
+    table, th, td{
+        border: 1px black solid;
+    }
+    /* td:nth-child(even),th:nth-child(even){
+        background-color: aqua;
+    } */
+     /* tr:hover{
+        background-color:aqua ;
+     } */
+     /* td:hover{
+        background-color: blue;
+     }
+     ul{
+        list-style-type: none;
+        background-color: aqua;
+        float: left;
+     }
+     li{
+        float: left;
+     } */
+</style>
+<body>
+    <h2>Basic HTML Table</h2>
+    <table>
+        <!-- <colgroup>
+            <col span="3" style="background-color: aqua;">
+        </colgroup> -->
+        <tr>
+            <th>Level 1</th>
+            <th>Level 2</th>
+            <th>Level 3</th>
+            <th>Info</th>
+            <th>Name</th>
+        </tr>
+
+        <tr>
+            <td rowspan="6">System</td>
+            <td rowspan="4">System App</td>
+            <td rowspan="3">SystemEnv</td> 
+            <td>App Test</td>
+            <td>Foo</td>
+        </tr>
+        <tr>
+            <td >App Memory</td>
+            <td>Foo</td>
+        </tr>
+        <tr>
+            <td>App Test</td>
+            <td>Bar</td>
+        </tr>
+        <tr>
+            <td>System Env2</td>
+            <td>App Test</td>
+            <td>Bar</td>
+        </tr>
+        <tr>
+            <td rowspan="2">System Memory</td>
+            <td rowspan="2">Memory Test</td>
+            <td>Memory Func</td>
+            <td>Foo</td>
+        </tr>
+        <tr>
+            <td>App Test</td>
+            <td>Foo</td>
+        </tr>
+    </table>
+
+
+
+    <!-- <ul>
+        <li>123</li>
+        <li>123</li>
+        <li>123</li>
+        <li>123</li>
+    </ul> -->
+
+<!-- 
+    <ul>
+        <li>123
+            <ol type="i">
+                <li>xyz</li>
+                <li>xyz</li>
+                <li>xyz</li>
+                <li>xyz</li>
+                <li>xyz</li>
+            </ol>
+        </li>
+        <li>xyz</li>
+        <li>abc</li>
+    </ul>
+
+    
+    <ol type="I">
+        <li>123
+            <ul>
+                <li>123</li>
+                <li>123</li>
+                <li>123</li>
+                <li>123</li>
+            </ul>
+        </li>
+        <li>xyz</li>
+        <li>abc</li>
+    </ol>
+
+    <dl>
+        <dt>coffe</dt>
+        <dd>- brown</dd>
+    </dl> -->
+</body>
+</html>

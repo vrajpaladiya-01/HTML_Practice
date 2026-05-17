@@ -1,0 +1,259 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+header{
+    width: 100%;
+    height: 50px;
+    background-color: rgb(94, 56, 7);
+    color: wheat;
+    font-size: 23px;
+    text-align: center;
+    padding-top: 6px;
+}
+
+.d1{
+    width: 33.33%;
+    height: 700px;
+    background-color: rgb(245, 168, 68);
+    color: black;
+    text-align: center;
+    float: left;
+    font-size: 50px;
+}
+.d2 p{
+    font-size: 50px;
+}
+.d2{
+    width: 66.66%;
+    height: 700px;
+    background-color: rgb(245, 150, 26);
+    /* color: black; */
+    text-align: center;
+    float: left;
+}
+
+.c1{
+    width: 30%;
+    height: 50px;
+    background-color: rgb(161, 103, 15);
+    color: black;
+    text-align: center;
+    float: left;
+    margin: 570px 15px;
+    font-size: 30px;
+}
+
+footer{
+    width: 100%;
+    height: 50px;
+    background-color: rgb(94, 56, 7);
+    color: wheat;
+    font-size: 23px;
+    text-align: center;
+    clear: both;
+}
+@media screen and (max-width: 2560px) {
+    header{
+        height: 100px;
+        padding-top: 40px;
+        font-size: 50px;
+    }
+    footer{
+        height: 100px;
+        padding-top: 40px;
+        font-size: 50px;
+    }
+    .d1{
+        height: 1100px;
+    }
+    .d2{
+        height: 1100px;
+    }
+    .c1{
+        margin-top: 950px;
+        padding: 13px;
+        font-size: 50px;
+    }
+}
+@media screen and (max-width: 1440px) {
+    header{
+        height: 60px;
+        padding-top: 18px;
+        font-size: 30px;
+    }
+    footer{
+        height: 60px;
+        padding-top: 18px;
+        font-size: 30px;
+    }
+    .d1{
+        height: 650px;
+        font-size: 30px;
+    }
+    .d2{
+        height: 650px;    
+    }
+    .d2 p{
+        font-size: 30px;
+    }
+    .c1{
+        width: 28%;
+        height: 30px;
+        background-color: rgb(161, 103, 15);
+        color: black;
+        text-align: center;
+        float: left;
+        margin: 555px 10px;
+        font-size: 23px;
+    }
+}
+@media screen and (max-width: 1024px) {
+    header{
+        height: 50px;
+        padding-top: 20px;
+        font-size: 20px;
+    }
+    footer{
+        height: 50px;
+        padding-top: 20px;
+        font-size: 20px;
+    }
+    .d1{
+        height: 500px;
+        font-size: 25px;
+    }
+    .d2{
+        height: 500px;
+    }
+    .d2 p{
+        font-size: 25px;
+    }
+    .c1{
+       width: 26%;
+        height: 30px;
+        background-color: rgb(161, 103, 15);
+        color: black;
+        text-align: center;
+        float: left;
+        margin: 390px 10px;
+        font-size: 23px; 
+    }
+}
+@media screen and (max-width: 768px) {
+    header{
+        height: 40px;
+        font-size: 25px;
+        padding-top: 13px;
+    }
+    footer{
+        height: 40px;
+        font-size: 25px;
+        padding-top: 13px;
+    }
+    .d1{
+        height: 480px;
+        font-size: 20px;
+    }
+    .d2{
+        height: 480px;
+    }
+    .d2 p{
+        font-size: 20px;
+    }
+    .c1{
+       width: 24%;
+        height: 30px;
+        background-color: rgb(161, 103, 15);
+        color: black;
+        text-align: center;
+        float: left;
+        margin: 390px 10px;
+        font-size: 23px; 
+    }
+}
+@media screen and (max-width: 425px) {
+    header{
+        height: 40px;
+        font-size: 20px;
+        padding-top: 12px;
+    }   
+    footer{
+        height: 40px;
+        font-size: 20px;
+        padding-top: 12px;
+    }
+    .d1{
+        height: 450px;
+        padding-top: 15px;
+    }
+    .d2{
+        height: 465px;
+    }
+    .d2 p{
+        padding-top: 15px;
+    }
+    .c1{
+        width: 15%;
+        height: 5px;
+        background-color: rgb(161, 103, 15);
+        color: black;
+        text-align: center;
+        float: left;
+        margin: 390px 12px;
+        font-size: 13px; 
+    }
+}
+@media screen and (max-width: 375px) {
+    header{
+        height: 30px;
+        font-size: 17px;
+        padding-top: 14px;
+    }
+    footer{
+        height: 30px;
+        font-size: 17px;
+        padding-top: 14px;
+    }
+    .d1{
+        font-size: 15px;
+    }
+    .d2 p{
+        font-size: 15px;
+    }
+    .c1{
+        width: 12%;
+        height: 5px;
+        background-color: rgb(161, 103, 15);
+        color: black;
+        text-align: center;
+        float: left;
+        margin: 390px 12px;
+        font-size: 12px;
+    }
+}
+@media screen and (max-width: 320px) {
+    header{
+        height: 25px;
+        font-size: 15px;
+        padding-top: 7px;
+    }
+    footer{
+        height: 25px;
+        font-size: 15px;
+        padding-top: 7px;
+    }
+    .d1{
+        font-size: 15px;
+    }
+    .d2 p{
+        font-size: 15px;
+    }
+    .c1{
+        margin-top: 400px;
+        padding: 10px;
+        font-size: 10px;
+        text-align: center;
+    }
+}

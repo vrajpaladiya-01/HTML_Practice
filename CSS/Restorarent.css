@@ -1,0 +1,334 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+header{
+    width: 100%;
+    height: 650px;
+}
+
+.himg1{
+    width: 44%;
+    height: 640px;
+    float: left;
+    background-image: url("../IMG/Rest_head1.jpeg");
+    background-size: cover;
+}
+
+.himg2{
+    width: 12%;
+    height: 640px;
+    float: left;
+    background-color: #fcc133;
+}
+
+.himg2 h1{
+    font-size: 45px;
+    margin-top: 180px;
+    margin-left: 40px;
+}
+
+.himg3{
+    width: 44%;
+    height: 640px;
+    float: left;
+    background-image: url("../IMG/Rest_head2.jpeg");
+    background-size: cover;
+}
+
+.content{
+    width: 100%;
+    height: 450px;
+    background-color: #292930;
+    clear: both;
+}
+
+.h11{
+    width: 230px;
+    height: 100px;
+    color: white;
+    font-size: 45px;
+    padding-left: 150px;
+    padding-top: 250px;
+    float: left;
+}
+
+.cimg1{
+    width: 18%;
+    height: 370px;
+    background-image: url("../IMG/Rest_cimg1.jpeg");
+    background-size: cover;
+    margin-left: 70px;
+    margin-top: 60px;
+    float: left;
+}
+
+.paragraph{
+    width: 33%;
+    height: 450px;
+    background-color: #FCC133;
+    float: left;
+    margin-left: 100px;
+}
+
+.paragraph p{
+    font-weight: 700;
+    font-size: 22px;
+    padding-top: 110px;
+    padding-left: 55px;
+}
+
+@media screen and (max-width:1024px) {
+    header{
+        height: 750px;
+    }
+
+    .himg1{
+        width: 41%;
+        height: 750px;
+    }
+
+    .himg2{
+        width: 18%;
+        height: 750px;
+    }
+
+    .himg2 h1{
+        font-size: 45px;
+        margin-top: 230px;
+        margin-left: 45px;
+    }
+
+    .himg3{
+        width: 41%;
+        height: 750px;
+    }
+
+    .content{
+        height: 450px;
+    }
+
+    .h11{
+        width: 230px;
+        height: 100px;
+        font-size: 40px;
+        padding: 200px 0px 0px 120px;
+    }
+
+    .cimg1{
+        width: 18%;
+        height: 350px;
+        margin-left: 50px;
+    }
+
+    .paragraph{
+        width: 33%;
+        height: 450px;
+        margin-left: 50px;
+    }
+
+    .paragraph p{
+        font-size: 20px;
+        padding: 110px 20px 0px;
+    }
+}
+
+@media screen and (max-width:768px) {
+    header{
+        height: 450px;
+    }
+
+    .himg1{
+        width: 41%;
+        height: 450px;
+    }
+
+    .himg2{
+        width: 18%;
+        height: 450px;
+    }
+
+    .himg2 h1{
+        font-size: 35px;
+        font-weight: 800;
+        margin-top: 115px;
+        margin-left: 36px;
+    }
+
+    .himg3{
+        width: 41%;
+        height: 450px;
+    }
+
+    .content{
+        height: 500px;
+    }
+
+    .h11{
+        width: 200px;
+        height: 100px;
+        font-size: 30px;
+        padding: 280px 0px 0px 100px;
+    }
+
+    .cimg1{
+        width: 22%;
+        height: 350px;
+        margin-top: 100px;
+        margin-left: 0px;
+    }
+
+    .paragraph{
+        width: 33%;
+        height: 500px;
+        margin-left: 13px;
+    }
+
+    .paragraph p{
+        font-size: 20px;
+        padding: 110px 20px 0px;
+    }
+}
+
+@media screen and (max-width:425px) {
+    header{
+        height: 800px;
+    }
+
+    .himg1{
+        width: 100%;
+        height: 300px;
+    }
+
+    .himg2{
+        width: 100%;
+        height: 200px;
+    }
+
+    .himg2 h1{
+        font-size: 23px;
+        font-weight: 800;
+        margin-top: 30px;
+        margin-left: 190px;
+    }
+
+    .himg3{
+        width: 100%;
+        height: 300px;
+    }
+
+    .content{
+        height: 820px;
+    }
+
+    .h11{
+        width: 100%;
+        height: 0px;
+        font-size: 28px;
+        padding-top: 30px;
+        padding-left: 35px;
+    }
+
+    .cimg1{
+        width: 50%;
+        height: 350px;
+        margin: 100px 20px 10px 105px;
+    }
+
+    .paragraph{
+        width: 80%;
+        height: 300px;
+        margin: 30px 20px 30px 40px;
+    }
+
+    .paragraph p{
+        font-size: 20px;
+        padding: 33px 20px 20px 20px;
+    }
+}
+
+@media screen and (max-width:375px) {
+    header{
+        height: 700px;
+    }
+
+    .himg1{
+        width: 100%;
+        height: 280px;
+    }
+
+    .himg2{
+        width: 100%;
+        height: 140px;
+    }
+
+    .himg2 h1{
+        font-size: 20px;
+        font-weight: 800;
+        margin-top: 13px;
+        margin-left: 170px;
+    }
+
+    .himg3{
+        width: 100%;
+        height: 280px;
+    }
+
+    .content{
+        height: 820px;
+    }
+
+    .h11{
+        width: 100%;
+        height: 0px;
+        font-size: 26px;
+        padding-top: 30px;
+        padding-left: 33px;
+    }
+
+    .cimg1{
+        width: 50%;
+        height: 350px;
+        margin: 100px 20px 10px 105px;
+    }
+
+    .paragraph{
+        width: 80%;
+        height: 300px;
+        margin: 30px 20px 30px 40px;
+    }
+
+    .paragraph p{
+        font-size: 20px;
+        padding: 33px 20px 20px 20px;
+    }
+}
+
+@media screen and (max-width:320px) {
+    header{
+        height: 600px;
+    }
+
+    .himg1{
+        width: 100%;
+        height: 240px;
+    }
+
+    .himg2{
+        width: 100%;
+        height: 120px;
+    }
+
+    .himg2 h1{
+        font-size: 15px;
+        font-weight: 800;
+        margin-top: 13px;
+        margin-left: 145px;
+    }
+
+    .himg3{
+        width: 100%;
+        height: 240px;
+    }
+}

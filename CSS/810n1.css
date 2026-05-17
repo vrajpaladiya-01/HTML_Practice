@@ -1,0 +1,53 @@
+ul{
+    background-color: black;
+    list-style-type: none;
+    overflow: hidden;
+    border-radius: 50px;
+    margin: 0px;
+    padding: 0px;
+}
+
+li{
+    float: left;
+}
+li a{
+    display: block;
+    padding: 10px 20px;
+    color: aliceblue;
+    text-decoration: none;
+    text-align: center;
+    margin-top: 11px;
+}
+
+li a:hover{
+    background-color: rgb(24, 23, 23);
+    border-radius: 20px;
+    font-weight: 600;
+} 
+
+#gmail a{
+    color: black;
+    background-color: aliceblue;
+    border-radius: 50px;
+    margin: 10px;
+}
+#gmail{
+    float: inline-end;
+}
+
+#gmail a:hover{
+    color: #012c3d;
+}
+
+i{
+    color: black;
+    background-color: aliceblue;
+    border-radius: 100%;
+    padding: 10px 10px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+}
+#icon{
+    float: inline-start;
+    margin-top: 11px;
+}

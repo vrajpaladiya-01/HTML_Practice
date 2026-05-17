@@ -1,0 +1,28 @@
+ul{
+    background-color: darksalmon;
+    list-style-type: none;
+    overflow: hidden;
+}
+
+li{
+    float: left;
+}
+
+li a{
+    display: block;
+    text-decoration: none;
+    text-align: center;
+    padding: 10px 20px;
+    color: rgb(90, 1, 1);
+}
+
+li a:hover{
+    background-color: rgb(252, 184, 161);
+    border-radius: 10px;
+}
+
+i{
+    color: black;
+    font-size: 20px;
+    margin-top: 9px;
+}

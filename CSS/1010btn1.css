@@ -1,0 +1,11 @@
+p a{
+    padding: 10px;
+    background-color: #fa5c83;
+    color: black;
+    border-radius: 10px;
+    float: left;
+}
+
+iframe{
+    float: left;
+}

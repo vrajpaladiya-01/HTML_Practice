@@ -1,0 +1,345 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+header{
+    width: 100%;
+    height: 150px;
+}
+
+.logo{
+    width: 15%;
+    height: 65px;
+    margin-left: 90px;
+    margin-top: 30px;
+    float: left;
+}
+
+.hed1{
+    float: left;
+    font-size: 20px;
+    margin-left: 430px;
+    margin-top: 50px;
+    cursor: pointer;
+}
+
+.hed2{
+    float: left;
+    font-size: 20px;
+    margin-left: 50px;
+    margin-top: 50px;
+    cursor: pointer;
+}
+
+.hed3{
+    float: left;
+    font-size: 20px;
+    margin-left: 50px;
+    margin-top: 50px;
+    color: #93B6D8;
+    cursor: pointer;
+}
+
+.hed4{
+    float: left;
+    font-size: 20px;
+    margin-left: 50px;
+    margin-top: 50px;
+    cursor: pointer;
+}
+
+.hed5{
+    float: left;
+    font-size: 20px;
+    margin-left: 50px;
+    margin-top: 50px;
+    cursor: pointer;
+}
+
+.hed1:hover{
+    color: #E7BA74;
+}
+
+.hed2:hover{
+    color: #E7BA74;
+}
+
+.hed3:hover{
+    color: #E7BA74;
+}
+
+.hed4:hover{
+    color: #E7BA74;
+}
+
+.hed5:hover{
+    color: #E7BA74;
+}
+
+.ourservice{
+    width: 100%;
+    height: 550px;
+    background-image: url("../IMG/HC_head.jpg");
+    background-size: cover;
+}
+
+.our1{
+    color: white;
+    font-size: 25px;
+    padding-top: 150px;
+    padding-left: 110px;
+}
+
+
+.our2{
+    font-size: 50px;
+    color: white;
+    padding-top: 20px;
+    padding-left: 110px;
+}
+
+.our3{
+    font-size: 20px;
+    color: white;
+    padding-top: 20px;
+    padding-left: 110px;
+}
+
+.mainbox{
+    width: 100%;
+    height: 1000px;
+    padding: 40px 0px;
+}
+
+.textour{
+    font-size: 45px;
+    padding-top: 45px;
+    padding-left: 550px;
+    padding-bottom: 40px;
+}
+
+.box1{
+    width: 27%;
+    height: 400px;
+    background-color: #f2f2f2;
+    float: left;
+    margin-left: 105px;
+    border-radius: 50px;
+}
+
+.box2{
+    width: 27%;
+    height: 400px;
+    background-color: #f2f2f2;
+    float: left;
+    margin-left: 30px;
+    border-radius: 50px;
+}
+
+.box3{
+    width: 27%;
+    height: 400px;
+    background-color: #f2f2f2;
+    float: left;
+    margin-left: 30px;
+    border-radius: 50px;
+}
+
+.box4{
+    width: 27%;
+    height: 400px;
+    background-color: #f2f2f2;
+    float: left;
+    margin-left: 105px;
+    margin-top: 30px;
+    border-radius: 50px;
+}
+
+.box5{
+    width: 27%;
+    height: 400px;
+    background-color: #f2f2f2;
+    float: left;
+    margin-left: 30px;
+    margin-top: 30px;
+    border-radius: 50px;
+}
+
+.box6{
+    width: 27%;
+    height: 400px;
+    background-color: #f2f2f2;
+    float: left;
+    margin-left: 30px;
+    margin-top: 30px;
+    border-radius: 50px;
+}
+
+.db1{
+    font-size: 24px;
+    padding-left: 20px;
+    padding-top: 23px;
+}
+
+.db2{
+    font-size: 20px;
+    padding-top: 15px;
+    padding-left: 20px;
+}
+
+.bimg1{
+    width: 80%;
+    height: 200px;
+    background-image: url("../IMG/HC_con1.jpg");
+    background-size: cover;
+    border-radius: 30px;
+    margin-top: 30px;
+    margin-left: 30px;
+}
+
+.bimg2{
+    width: 80%;
+    height: 200px;
+    background-image: url("../IMG/HC_con2.jpg");
+    background-size: cover;
+    border-radius: 30px;
+    margin-top: 30px;
+    margin-left: 30px;
+}
+
+.bimg3{
+    width: 80%;
+    height: 200px;
+    background-image: url("../IMG/HC_con3.jpg");
+    background-size: cover;
+    border-radius: 30px;
+    margin-top: 30px;
+    margin-left: 30px;
+}
+
+.bimg4{
+    width: 80%;
+    height: 200px;
+    background-image: url("../IMG/HC_con4.jpg");
+    background-size: cover;
+    border-radius: 30px;
+    margin-top: 30px;
+    margin-left: 30px;
+}
+
+.bimg5{
+    width: 80%;
+    height: 200px;
+    background-image: url("../IMG/HC_con5.jpg");
+    background-size: cover;
+    border-radius: 30px;
+    margin-top: 30px;
+    margin-left: 30px;
+}
+
+.bimg6{
+    width: 80%;
+    height: 200px;
+    background-image: url("../IMG/HC_con6.jpg");
+    background-size: cover;
+    border-radius: 30px;
+    margin-top: 30px;
+    margin-left: 30px;
+}
+
+.contant{
+    width: 100%;
+    height: 650px;
+    background-color: #93B6D8;
+}
+
+.imgc1{
+    margin-top: 70px;
+    margin-left: 120px;
+    border-radius: 100px;
+}
+
+.textc{
+    color: white;
+    margin-top: 20px;
+    margin-left: 120px;
+}
+
+.textpc{
+    color: white;
+    font-size: 24px;
+    margin: 50px 100px 50px 120px;
+}
+
+.map{
+    width: 100%;
+    height: 600px;
+}
+
+.state{
+    width: 17%;
+    height: 500px;
+    margin-top: 30px;
+    margin-left: 140px;
+    float: left;
+}
+
+.sname{
+    font-weight: 600;
+    font-size: 23px;
+    margin-top: 10px;
+}
+
+.mapimg{
+    width: 72.5%;
+    height: 500px;
+    float: left;
+    margin-top: 30px;
+    background-image: url("../IMG/HC_map.png");
+    background-size: cover;
+}
+
+.footer{
+    width: 100%;
+    height: 500px;
+    background-image: url("../IMG/HC_footer.jpg");
+    background-size: cover;
+}
+
+.ftext{
+    font-size: 45px;
+    padding-top: 140px;
+    padding-left: 150px;
+}
+
+.fptext{
+    font-size: 21px;
+    padding-left: 150px;
+    padding-top: 23px;
+}
+
+.textinput{
+    width: 300px;
+    font-size: 16px;
+    border: none;
+    border-radius: 25px;
+    margin-left: 150px;
+    margin-top: 26px;
+    padding: 13px 70px 13px 20px;
+}
+
+.sbtn{
+    margin-left: 20px;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 30px;
+    background-color: #F19A0E;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.sbtn:hover{
+    background-color: #db8905;
+}

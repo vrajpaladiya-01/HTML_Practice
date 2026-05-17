@@ -1,0 +1,769 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+header{
+    display: flex;
+    align-items: center;
+}
+
+.header1{
+    /* background-color: rgb(255, 255, 255); */
+    margin: 40px 100px;
+    display: flex;
+    align-items: center;
+    /* overflow: hidden; */
+}
+
+img{
+    width: 100%;
+    height: 23px;
+    float: left;
+}
+
+ul{
+    margin-left: 100px;
+}
+
+#list{
+    color: rgb(92, 92, 92);
+    float: left;
+    list-style-type: none;
+    margin-left: 30px;
+    font-size: 20px;
+    /* padding-left: 30px; */
+}
+
+#list:hover{
+    text-decoration: underline;
+}
+
+.hi3{
+    border: none;
+}
+
+#hi31{
+    border: none;
+    font-size: 20px;
+}
+
+#option{
+    float: left;
+}
+
+#chartbar{
+    margin: 0px 10px 0px 100px;
+    font-size:25px;
+}
+
+.appointment{
+    margin: 0px 100px 0px 10px;
+    padding: 12px 40px;
+    color: white;
+    background-color: #CFB02C;
+    border-radius: 50px;
+    font-size: 20px;
+}
+
+.appointment:hover{
+    background-color: gray;
+}
+
+.imgd1{
+    width: 100%;
+    height: 300px;
+}
+
+.mdiv1{
+    width: 100%;
+    height: 300px;
+    background-image: url("/IMG/minor2.1.jpg");
+}
+
+.p11{
+    font-size: 70px;
+    font-weight: 900;
+    color: white;
+    padding: 100px 0px 0px 650px;
+}
+
+.p12{
+    margin-top: 10px;
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+    padding-left: 640px;
+}
+
+.p13{
+    color: white;
+}
+
+.box1{
+    width: 40%;
+    height: 400px;
+    background-color: aqua;
+    margin-left: 100px;
+    margin-top: 100px;
+    float: left;
+}
+
+.box2{
+    width: 40%;
+    height: 400px;
+    background-color: rgb(43, 116, 116);
+    margin-left: 100px;
+    margin-top: 100px;
+    float: left;
+}
+
+.box3{
+    width: 40%;
+    height: 400px;
+    background-color: rgb(101, 43, 116);
+    margin-left: 100px;
+    margin-top: 400px;
+    float: left;
+}
+
+.box4{
+    width: 40%;
+    height: 400px;
+    background-color: rgb(60, 116, 43);
+    margin-left: 100px;
+    margin-top: 400px;
+    float: left;
+}
+
+.box5{
+    width: 40%;
+    height: 400px;
+    background-color: rgb(109, 116, 43);
+    margin-left: 100px;
+    margin-top: 400px;
+    margin-bottom: 350px;
+    float: left;
+}
+
+.box6{
+    width: 40%;
+    height: 400px;
+    background-color: rgb(116, 43, 65);
+    margin-left: 100px;
+    margin-top: 400px;
+    margin-bottom: 350px;
+    float: left;
+}
+
+.boxp11{
+    font-size: 25px;
+    padding-top: 30px;
+}
+
+.btn{
+    font-size: 23px;
+    font-weight: 600;
+    color: white;
+    background-color: #CFB02C;
+    border: none;
+    padding: 10px 30px;
+    margin-top: 20px;
+    border-radius: 0px 25px;
+    cursor: pointer;
+}
+
+.btn:hover{
+    background-color: rgb(128, 128, 128);
+}
+
+#boximage{
+    width: 100%;
+    height: 100%;
+    margin-bottom: 20px;
+}
+
+.text{
+    margin-top: 10px;
+}
+footer{
+    width: 100%;
+    clear: both;
+}
+.ftr1{
+    width: 25%;
+    height: 400px;
+    background-color: #293330;
+    float: left;
+  
+}
+
+.logofooter{
+    width: 50%;
+    height: 35px;
+     padding-top: 120px;
+    margin-left: 90px;
+    /* display: block; */
+}
+   
+.fallicon{
+    width: 100%;
+    height: 50px;
+    color: #CFB02C;
+    margin-top: 180px;
+}
+
+#iconf1{
+    margin-left: 90px;
+    font-size: 25px;
+}
+
+#iconf2{
+    font-size: 25px;
+    margin-left: 5px;
+}
+
+#iconf3{
+    font-size: 25px;
+    margin-left: 5px;
+}
+
+.ftr2{
+   width: 25%;
+    height: 400px;
+    background-color: #293330;
+    color: #CFB02C;
+    float: left;
+
+}
+
+.h1{
+    margin-top: 130px;
+    margin-bottom: 10px;
+    color: white;
+    font-size: 30px;
+    font-weight: 900;
+}
+
+.h11{
+    font-size: 20px;
+    color: #CFB02C;
+    padding-top: 10px;
+    cursor: pointer;
+}
+
+.ftr3{
+    width: 25%;
+    height: 400px;
+    background-color: #293330;
+    float: left;
+  
+}
+
+.ftr4{
+    width: 25%;
+    height: 400px;
+    background-color: #293330;
+    float: left;
+    
+}  
+
+label{
+    color: bisque;
+    font-size: 30px;
+}
+input{
+    padding: 20px 90px 20px 10px;
+    border: none;
+    border-radius: 30px;
+    margin-top: 5px;
+}
+
+.btn1{
+    font-size: 23px;
+    font-weight: 600;
+    color: white;
+    background-color: #CFB02C;
+    border: none;
+    padding: 15px 85px 15px 85px;
+    margin-top: 20px;
+    border-radius: 25px 25px;
+    cursor: pointer;
+}
+
+.btn1:hover{
+    background-color: gray;
+}
+
+@media screen and(max-width:2560px){
+    .header1{
+        margin: 80px 200px;
+        display: flex;
+        align-items: center;
+    }
+    img{
+        width: 600px;
+        height: 88px;
+        float: left;
+    }
+    #list{
+        color: rgb(92, 92, 92);
+        float: left;
+        list-style-type: none;
+        margin-left: 60px;
+        font-size: 40px;
+    }
+    #chartbar{
+        margin: 0px 100px 0px 500px;
+        font-size:50px; 
+    }
+
+    .appointment{
+        margin: 0px 100px 0px 1000px;
+        padding: 60px 200px;
+        color: white;
+        background-color: #CFB02C;
+        border-radius: 100px;
+        font-size: 40px;
+    }
+
+    .box1{
+    width: 50%;
+    height: 400px;
+    background-color: aqua;
+    margin-left: 100px;
+    margin-top: 100px;
+    float: left;
+}   
+
+}
+
+@media screen and (max-width:1440px) {
+    .header1{
+        margin: 40px 100px;
+        display: flex;
+        align-items: center;
+    }
+
+    img{
+        width: 150px;
+        height: 22px;
+        float: left;
+    }
+    ul{
+        margin-left: 100px;
+    }
+
+    #list{
+        color: rgb(92, 92, 92);
+        float: left;
+        list-style-type: none;
+        margin-left: 30px;
+        font-size: 20px;
+    }
+
+    #option{
+        float: left;
+    }
+
+    #chartbar{
+        margin: 0px 10px 0px 180px;
+        font-size:25px; 
+    }
+
+    .appointment{
+        margin: 0px 100px 0px 10px;
+        padding: 12px 40px;
+        color: white;
+        background-color: #CFB02C;
+        border-radius: 50px;
+        font-size: 20px;
+    }  
+}
+
+@media screen and (max-width:1024px) {
+    .header1{
+        margin: 15px 37px;
+        display: flex;
+        align-items: center;
+    }
+    #list{
+        color: rgb(92, 92, 92);
+        float: left;
+        list-style-type: none;
+        margin-left: 9px;
+        font-size: 12px;
+    }
+    #hi31{
+        border: none;
+        font-size: 12px;
+    }
+    #chartbar{
+        margin: 0px 10px 0px 160px;
+        font-size:15px; 
+    }
+    .appointment{
+        border-radius: 30px;
+        font-size: 12px;
+    } 
+    .mdiv1{
+        height: 250px;
+    }
+
+    .p11{
+        font-size: 50px;
+        padding: 80px 0px 0px 450px;
+    }
+
+    .p12{
+        font-size: 17px;
+        padding-left: 450px;
+    } 
+    .box1{
+        height: 350px;
+        margin-left: 68px;
+        margin-top: 70px;
+    }
+    .box2{
+        height: 350px;
+        margin-left: 68px;
+        margin-top: 70px;
+    }
+    .box3{
+        height: 350px;
+        margin-left:68px;
+        margin-top: 400px;
+    }
+    .box4{
+        height: 350px;
+        margin-left: 68px;
+        margin-top: 400px;
+    }
+    .box5{
+        height: 350px;
+        margin-left: 68px;
+        margin-top: 400px;
+        margin-bottom: 400px;
+    }
+    .box6{
+        height: 350px;
+        margin-left: 68px;
+        margin-top: 400px;
+        margin-bottom: 400px;
+    }
+    .boxp11{
+        font-size: 20px;
+        padding-top: 20px;
+    }
+    .ftr1{
+        height: 450px;
+    }
+
+    .logofooter{
+        width: 70%;
+        height: 27px;
+        padding-top: 70px;
+        margin-left: 45px;
+    }
+
+    .fallicon{
+        margin-top: 130px;
+    }
+    #iconf1{
+        margin-left: 45px;
+        font-size: 20px;
+    }
+
+    .ftr2{
+        height: 450px;
+    }
+    .h1{
+        margin-top: 70px;
+        margin-bottom: 10px;
+        margin-left: 4px;
+        font-weight: 700;
+    }
+    .h11{
+        font-size: 20px;
+        padding-left: 4px;
+    }
+    .ftr3{
+        height: 450px;
+    }
+
+    .ftr4{
+        height: 450px;
+    }  
+
+    label{
+        font-size: 17px;
+    }
+    input{
+        padding: 11px 55px 11px 10px;
+    }
+
+    .btn1{
+        font-size: 19px;
+        font-weight: 400;
+        padding: 11px 80px 11px 80px;
+        margin-top: 12px;
+    }
+
+}
+
+@media screen and (max-width:768px) {
+    .header1{
+        margin: 15px 15px 15px 35px;
+    }
+    #list{
+        margin-left: 8px;
+        font-size: 10px;
+    }
+    #hi31{
+        font-size: 10px;
+    }
+    #chartbar{
+        margin: 0px 10px 0px 100px;
+        font-size:15px; 
+    }
+    .appointment{
+        margin: 0px 20px 0px 10px;
+        padding: 9px 10px;
+        font-size: 12px;
+    }
+
+    .p11{
+        font-size: 45px;
+        padding: 80px 0px 0px 360px;
+    }
+
+    .p12{
+        padding-left: 360px;
+    }   
+    .box1{
+        width: 88%;
+        height: 500px;
+        margin: 70px 50px 200px 49px;
+    }
+    .box2{
+        width: 88%;
+        height: 500px;
+        margin: 70px 50px 200px 49px;
+    }
+    .box3{
+        width: 88%;
+        height: 500px;
+        margin: 70px 50px 200px 49px;
+    }
+    .box4{
+        width: 88%;
+        height: 500px;
+        margin: 70px 50px 200px 49px;
+    }
+    .box5{
+        width: 88%;
+        height: 500px;
+        margin: 70px 50px 200px 49px;
+    }
+    .box6{
+        width: 88%;
+        height: 500px;
+        margin: 70px 50px 280px 49px;
+    }
+    .boxp11{
+        font-size: 18px;
+        padding-top: 15px;
+    }
+    .ftr1{
+        width: 50%;
+        height: 450px;
+    }
+
+    .logofooter{
+        width: 50%;
+        height: 27px;
+        padding-top: 90px;
+        margin-left: 45px;
+    }
+
+    .fallicon{
+        margin-top: 150px;
+    }
+    #iconf1{
+        margin-left: 45px;
+        font-size: 18px;
+    }
+    #iconf2{
+        font-size: 18px;
+    }
+    #iconf3{
+        font-size: 18px;
+    }
+
+    .ftr2{
+        width: 50%;
+        height: 450px;
+    }
+    .h1{
+        margin-top: 80px;
+        font-weight: 900;
+    }
+    .h11{
+        font-size: 18px;
+        /* padding-left: 20px; */
+    }
+    .fh12{
+        margin-left: 45px;
+    }
+    .ftr3{
+        padding-left: 45px;
+        width: 44.1%;
+        height: 450px;
+    }
+
+    .ftr4{
+        width: 50%;
+        height: 450px;
+    }  
+    label{
+        font-size: 20px;
+    }
+    input{
+        /* margin-top: 40px; */
+        padding: 13px 100px 13px 10px;
+    }
+
+    .btn1{
+        font-weight: 700;
+        font-size: 20px;
+        padding: 13px 100px 13px 100px;
+    }
+}
+
+@media screen and (max-width:425px) {
+    .header1{
+        margin: 15px 25px;
+    }
+    #list{
+        margin-left: 8px;
+        font-size: 10px;
+    }
+    #hi31{
+        font-size: 10px;
+    }
+    #chartbar{
+        margin: 0px 0px 0px 100px;
+        font-size:15px; 
+    }
+    .appointment{
+        margin: 0px 200px 0px 100px;
+        padding: 9px 10px;
+        font-size: 12px;
+    }
+
+    .p11{
+        font-size: 45px;
+        padding: 80px 0px 0px 360px;
+    }
+
+    .p12{
+        padding-left: 360px;
+    }   
+    .box1{
+        width: 88%;
+        height: 500px;
+        margin: 70px 50px 200px 49px;
+    }
+    .box2{
+        width: 88%;
+        height: 500px;
+        margin: 70px 50px 200px 49px;
+    }
+    .box3{
+        width: 88%;
+        height: 500px;
+        margin: 70px 50px 200px 49px;
+    }
+    .box4{
+        width: 88%;
+        height: 500px;
+        margin: 70px 50px 200px 49px;
+    }
+    .box5{
+        width: 88%;
+        height: 500px;
+        margin: 70px 50px 200px 49px;
+    }
+    .box6{
+        width: 88%;
+        height: 500px;
+        margin: 70px 50px 280px 49px;
+    }
+    .boxp11{
+        font-size: 18px;
+        padding-top: 15px;
+    }
+    .ftr1{
+        width: 50%;
+        height: 450px;
+    }
+
+    .logofooter{
+        width: 50%;
+        height: 27px;
+        padding-top: 90px;
+        margin-left: 45px;
+    }
+
+    .fallicon{
+        margin-top: 150px;
+    }
+    #iconf1{
+        margin-left: 45px;
+        font-size: 18px;
+    }
+    #iconf2{
+        font-size: 18px;
+    }
+    #iconf3{
+        font-size: 18px;
+    }
+
+    .ftr2{
+        width: 50%;
+        height: 450px;
+    }
+    .h1{
+        margin-top: 80px;
+        font-weight: 900;
+    }
+    .h11{
+        font-size: 18px;
+        /* padding-left: 20px; */
+    }
+    .fh12{
+        margin-left: 45px;
+    }
+    .ftr3{
+        padding-left: 45px;
+        width: 44.1%;
+        height: 450px;
+    }
+
+    .ftr4{
+        width: 50%;
+        height: 450px;
+    }  
+    label{
+        font-size: 20px;
+    }
+    input{
+        padding: 13px 100px 13px 10px;
+    }
+
+    .btn1{
+        font-weight: 700;
+        font-size: 20px;
+        padding: 13px 100px 13px 100px;
+    }
+
+}
